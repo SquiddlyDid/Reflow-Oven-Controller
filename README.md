@@ -6,6 +6,8 @@ Version 3, 29 December 2026.
 
 ![The controller in its case](images/reflow-controller-v3-assembly-views.png)
 
+**[Explore it in 3D](https://squiddlydid.github.io/Reflow-Oven-Controller/3d-view/reflow-controller-v3-3d-view.html)**
+
 > **DANGER: MAINS VOLTAGE.** This project connects to mains electricity inside an oven. Mistakes can kill or start a fire. Do not build it unless you are competent to work on mains equipment. Read [Safety](#safety) first.
 
 > **Work in progress.** The boards and case in this repository have not yet been built or tested. Treat everything here as a design to check, not a proven product.
@@ -25,7 +27,7 @@ The idea came from two published projects. Both are well worth a look:
 - **[Reflow Controller](https://github.com/makermoekoe/Reflow-Controller)** by MakerMoe
 - **[ReflowMaster](https://github.com/UnexpectedMaker/ReflowMaster)** by Unexpected Maker
 
-The schematics, circuit boards and software for this project are the author's own work. Two small details follow MakerMoe's v2 board: the buzzer footprint, and the choice and pad arrangement of the status LED.
+The schematics, circuit boards and software for this project are the author's own work. One small detail follows MakerMoe's v2 board: the choice and pad arrangement of the status LED.
 
 This project is not connected with or endorsed by MakerMoe, Unexpected Maker, SilverCrest or Lidl.
 
@@ -43,11 +45,9 @@ The software is not included at this stage.
 
 ### See it in 3D
 
-GitHub shows web pages as code, so download the page and open it from your computer:
+**[Open the 3D view](https://squiddlydid.github.io/Reflow-Oven-Controller/3d-view/reflow-controller-v3-3d-view.html)** in your web browser. It is about 3.6 MB, so give it a few seconds to load.
 
-1. Open [`3d-view/reflow-controller-v3-3d-view.html`](3d-view/reflow-controller-v3-3d-view.html).
-2. Click the download button ("Download raw file").
-3. Open the downloaded file in a web browser. It works without an internet connection.
+To keep a copy, open [the file](3d-view/reflow-controller-v3-3d-view.html) and click "Download raw file". The copy works without an internet connection.
 
 You can turn and zoom the model, switch each part on and off, make the case see-through, and cut it away from the front. The relay, its plate and a few components are drawn as plain blocks. Screws, wires and the oven are not drawn.
 
@@ -164,5 +164,4 @@ You may use, share and adapt this work for **non-commercial** purposes, as long 
 The licence covers this project's own work. It does not cover:
 
 - symbols, footprints and 3D shapes copied or adapted from the KiCad libraries, which remain under [KiCad's library licence](https://www.kicad.org/libraries/license/);
-- the buzzer footprint (`MLT-5030-BUZZER`), which comes from MakerMoe's v2 board;
 - product names and trade marks, which belong to their owners.
