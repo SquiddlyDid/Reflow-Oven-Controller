@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "rc3")(type "KiCad")(uri "${KIPRJMOD}/rc3.pretty")(options "")(descr "Reflow controller v3 supply board: footprints (copies of KiCad standard-library footprints, plus the v2 buzzer)"))
+)
