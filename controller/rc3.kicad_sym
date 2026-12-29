@@ -816,7 +816,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "rc3:MLT-5030-BUZZER"
+		(property "Footprint" "rc3:Buzzer_Huaneng_MLT-5030"
 			(at -0.635 2.54 90)
 			(show_name no)
 			(do_not_autoplace no)
