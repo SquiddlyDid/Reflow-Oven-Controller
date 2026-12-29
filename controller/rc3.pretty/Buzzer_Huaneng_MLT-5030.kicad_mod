@@ -1,0 +1,260 @@
+(footprint "Buzzer_Huaneng_MLT-5030"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "MLT-5030 passive electromagnetic SMD buzzer, 5.2 x 5.2 x 3.1 mm, 4 kHz, Jiangsu Huaneng (Huawha). Drawn from the maker's product specification dated 2021-3-12, sections 4 and 5.1: soldering pattern 4.8 x 6.0 mm overall, gaps 2.0 and 1.0 mm. Seen from above with the cut corner at top left: P- top right, P+ bottom right, NC (dummy) bottom left. https://www.lcsc.com/datasheet/C95297.pdf")
+	(tags "buzzer magnetic transducer SMD MLT-5030")
+	(property "Reference" "REF**"
+		(at 0 -4 0)
+		(layer "F.SilkS")
+		(uuid "7f2d67ad-45f2-5d03-940a-7ddccd5ae917")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Buzzer_Huaneng_MLT-5030"
+		(at 0 4 0)
+		(layer "F.Fab")
+		(uuid "d83561ff-6f42-5dbf-91df-b44115de8fd9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ec212eb1-f47f-5b22-976a-7bc1d0812c34")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c416f00d-a2a6-599d-b5a5-e2deb94ea454")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.6 -2.6)
+		(end 2.6 -2.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bf836be2-eebd-5697-b0e1-b78a628c41db")
+	)
+	(fp_line
+		(start 2.6 -2.6)
+		(end 2.6 2.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1f716dcb-89c5-5151-9fb5-8ee0bcef3be5")
+	)
+	(fp_line
+		(start 2.6 2.6)
+		(end -2.6 2.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4f9910f9-3caf-56ee-811b-55f68fda5a33")
+	)
+	(fp_line
+		(start -2.6 2.6)
+		(end -2.6 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2e55fa37-5375-5929-be89-de4866285d28")
+	)
+	(fp_line
+		(start -2.6 -1.6)
+		(end -1.6 -2.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b8d7346e-affb-5d9c-8746-55160f8b47e6")
+	)
+	(fp_line
+		(start -2.85 -3.25)
+		(end 2.85 -3.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "4b437245-8792-5d26-9ccd-b28a4a24fb04")
+	)
+	(fp_line
+		(start 2.85 -3.25)
+		(end 2.85 3.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "723308fe-da50-5265-8056-a5eb97f45644")
+	)
+	(fp_line
+		(start 2.85 3.25)
+		(end -2.85 3.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "97d7f101-a005-5339-81f8-25aff985df0d")
+	)
+	(fp_line
+		(start -2.85 3.25)
+		(end -2.85 -3.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b84411f5-375d-5830-adc0-f1d3e780c2d4")
+	)
+	(fp_line
+		(start 0.7 -2.71)
+		(end -1.6456 -2.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "87864c11-2fe3-5cbd-ae02-7a9cd438c85f")
+	)
+	(fp_line
+		(start -1.6456 -2.71)
+		(end -2.71 -1.6456)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "85faed81-0df2-5840-b2dc-a2464d099961")
+	)
+	(fp_line
+		(start -2.71 -1.6456)
+		(end -2.71 2.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "988eec7c-9828-52be-936b-b13931b2269a")
+	)
+	(fp_line
+		(start -0.7 2.71)
+		(end 0.7 2.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "76013db8-6752-51b8-b358-88d45d8c9ead")
+	)
+	(fp_line
+		(start 2.71 -2.71)
+		(end 2.71 2.71)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ca070c8f-62c4-541a-a666-535fcad23704")
+	)
+	(fp_line
+		(start 3.1 2.4)
+		(end 3.8 2.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "63a53ac2-13ea-59f8-91e5-b7a17bef9c71")
+	)
+	(fp_line
+		(start 3.45 2.05)
+		(end 3.45 2.75)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f46f8ebc-35d6-5f06-8316-609502dd8328")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "2c634269-0d57-55cc-ae81-63a1a1f473dc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "NC" smd roundrect
+		(at -1.7 1.75)
+		(size 1.4 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1786)
+		(uuid "cb9e66a4-fec8-54d9-b846-e4fb8e16ae0f")
+	)
+	(pad "P+" smd roundrect
+		(at 1.7 1.75)
+		(size 1.4 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1786)
+		(uuid "5b1ad8be-d628-5834-9f28-e0b2dda32cab")
+	)
+	(pad "P-" smd roundrect
+		(at 1.7 -1.75)
+		(size 1.4 2.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1786)
+		(uuid "d28c9c9d-1137-5d53-8cf9-fe857ad1109f")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/rc3.3dshapes/Buzzer_MLT-5030.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
