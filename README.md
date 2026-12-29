@@ -49,7 +49,7 @@ The software is not included at this stage.
 
 To keep a copy, open [the file](3d-view/reflow-controller-v3-3d-view.html) and click "Download raw file". The copy works without an internet connection.
 
-You can turn and zoom the model, switch each part on and off, make the case see-through, and cut it away from the front. The relay, its plate and a few components are drawn as plain blocks. Screws, wires and the oven are not drawn.
+You can turn and zoom the model, switch each part on and off, make the case see-through, and cut it away from the front. The relay is drawn at its real outside size, with details judged from a photograph. Its plate and a few components are plain blocks. Fixing screws, wires and the oven are not drawn.
 
 ## How it works
 
@@ -111,7 +111,7 @@ You also need these parts, which are not on the boards:
 
 | Part | Notes |
 |---|---|
-| Solid-state relay | SSR-25DA type: 3 to 32 V DC control, mains output. Buy a genuine one from a reputable supplier |
+| Solid-state relay | SSR-25DA type, 63 x 44 x 24 mm: 3 to 32 V DC control, mains output. The case suits this size. Buy a genuine one from a reputable supplier |
 | Aluminium plate for the relay | Sits with the relay in the lower bay |
 | Display module | 2.2 inch, 240 x 320, SPI, ILI9341, type MSP2202 (67.2 x 40.1 mm) |
 | K-type thermocouple, one or two | Ungrounded (insulated) junction, unless solder jumpers JP1 and JP2 are closed |
